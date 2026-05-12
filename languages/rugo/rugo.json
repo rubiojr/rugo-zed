@@ -1,0 +1,102 @@
+{
+  "Define function": {
+    "prefix": ["def"],
+    "body": ["def $1($2)", "  $0", "end", ""],
+    "description": "New Rugo function."
+  },
+  "Lambda (fn)": {
+    "prefix": ["fn"],
+    "body": ["fn($1)", "  $0", "end"],
+    "description": "Rugo lambda expression."
+  },
+  "Lambda one-liner": {
+    "prefix": ["fn1"],
+    "body": ["fn($1) $0 end"],
+    "description": "One-line Rugo lambda."
+  },
+  "Struct": {
+    "prefix": ["struct"],
+    "body": ["struct $1", "  $0", "end", ""],
+    "description": "New Rugo struct."
+  },
+  "If else": {
+    "prefix": ["if"],
+    "body": ["if $1", "  $0", "else", "end"],
+    "description": "If statement with else."
+  },
+  "If elsif": {
+    "prefix": ["ife"],
+    "body": ["if $1", "  $0", "elsif $2", "  ", "else", "end"],
+    "description": "If with elsif and else."
+  },
+  "Case expression": {
+    "prefix": ["case"],
+    "body": ["case $1", "of $2 -> $3", "else -> $0", "end"],
+    "description": "Case expression."
+  },
+  "For each": {
+    "prefix": ["for"],
+    "body": ["for $1 in $2", "  $0", "end"],
+    "description": "Iterate over a collection."
+  },
+  "For key,value": {
+    "prefix": ["fork"],
+    "body": ["for $1, $2 in $3", "  $0", "end"],
+    "description": "Iterate over hash key/value pairs."
+  },
+  "While": {
+    "prefix": ["while"],
+    "body": ["while $1", "  $0", "end"],
+    "description": "While loop."
+  },
+  "Use stdlib module": {
+    "prefix": ["use"],
+    "body": ["use \"$1\""],
+    "description": "Import a Rugo stdlib module."
+  },
+  "Import Go package": {
+    "prefix": ["import"],
+    "body": ["import \"$1\""],
+    "description": "Import a Go stdlib package."
+  },
+  "Require module": {
+    "prefix": ["require"],
+    "body": ["require \"$1\""],
+    "description": "Require a user module."
+  },
+  "Try / or default": {
+    "prefix": ["try"],
+    "body": ["try $1 or $0"],
+    "description": "Try expression with default value."
+  },
+  "Try / or block": {
+    "prefix": ["tryb"],
+    "body": ["try $1 or err", "  $0", "end"],
+    "description": "Try expression with handler block."
+  },
+  "Spawn": {
+    "prefix": ["spawn"],
+    "body": ["spawn", "  $0", "end"],
+    "description": "Spawn a goroutine."
+  },
+  "Parallel": {
+    "prefix": ["parallel"],
+    "body": ["parallel", "  $0", "end"],
+    "description": "Parallel fan-out block."
+  },
+  "Embed file": {
+    "prefix": ["embed"],
+    "body": ["embed \"$1\" as $2"],
+    "description": "Embed a file at compile time."
+  },
+  "RATS test": {
+    "prefix": ["rats"],
+    "body": ["rats \"$1\"", "  $0", "end"],
+    "description": "RATS end-to-end test case."
+  },
+  "Puts": {
+    "prefix": ["puts"],
+    "body": ["puts $0"],
+    "description": "Print a value with newline."
+  }
+}

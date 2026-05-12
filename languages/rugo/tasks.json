@@ -1,0 +1,22 @@
+[
+  {
+    "label": "rugo run current file",
+    "command": "rugo",
+    "args": ["run", "$ZED_FILE"]
+  },
+  {
+    "label": "rugo emit Go for current file",
+    "command": "rugo",
+    "args": ["emit", "$ZED_FILE"]
+  },
+  {
+    "label": "rugo build current file",
+    "command": "rugo",
+    "args": ["build", "$ZED_FILE"]
+  },
+  {
+    "label": "rugo rats (current file)",
+    "command": "rugo",
+    "args": ["rats", "$ZED_FILE"]
+  }
+]

@@ -1,0 +1,30 @@
+{
+  "grammars": [
+    {
+      "name": "rugo",
+      "camelcase": "Rugo",
+      "scope": "source.rugo",
+      "path": ".",
+      "file-types": ["rugo"],
+      "injection-regex": "^rugo$"
+    }
+  ],
+  "metadata": {
+    "version": "0.1.0",
+    "license": "MIT",
+    "description": "Rugo grammar for tree-sitter",
+    "authors": [{"name": "rubiojr"}],
+    "links": {
+      "repository": "https://github.com/rubiojr/zed-rugo"
+    }
+  },
+  "bindings": {
+    "c": false,
+    "go": false,
+    "node": false,
+    "python": false,
+    "rust": false,
+    "swift": false,
+    "zig": false
+  }
+}

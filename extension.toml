@@ -1,0 +1,19 @@
+id = "rugo"
+name = "Rugo"
+description = "Rugo language support."
+version = "0.1.0"
+schema_version = 1
+authors = ["rubiojr <rubiojr@frameos.org>"]
+repository = "https://github.com/rubiojr/zed-rugo"
+snippets = "./languages/rugo/rugo.json"
+
+# The Rugo tree-sitter grammar is vendored locally in `grammars/rugo/` as its
+# own git repo. The `repository` URL below matches the placeholder origin in
+# that git repo's config — Zed's grammar-fetch step validates the origin URL,
+# then attempts `git fetch` (which fails harmlessly because the URL is not
+# reachable) and `git checkout` of `rev` (which succeeds because the rev is
+# the current HEAD of the vendored repo). The grammar source then compiles
+# from the existing `grammars/rugo/src/` files.
+[grammars.rugo]
+repository = "file:///rugo-local-grammar"
+rev = "d073b8c880fa939f33641929162e3ac71189b986"

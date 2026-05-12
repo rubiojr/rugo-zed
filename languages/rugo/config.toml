@@ -1,0 +1,31 @@
+name = "Rugo"
+grammar = "rugo"
+path_suffixes = ["rugo"]
+first_line_pattern = '^#!.*\brugo\b'
+line_comments = ["# "]
+autoclose_before = ";:.,=}])>"
+brackets = [
+    { start = "{", end = "}", close = true, newline = true },
+    { start = "[", end = "]", close = true, newline = true },
+    { start = "(", end = ")", close = true, newline = true },
+    { start = "\"", end = "\"", close = true, newline = false, not_in = [
+        "comment",
+        "string",
+    ] },
+    { start = "'", end = "'", close = true, newline = false, not_in = [
+        "comment",
+        "string",
+    ] },
+    { start = "`", end = "`", close = true, newline = false, not_in = [
+        "comment",
+        "string",
+    ] },
+]
+collapsed_placeholder = "# ..."
+tab_size = 2
+increase_indent_pattern = '^\s*(def|if|elsif|else|case|of|while|for|struct|spawn|parallel|try|fn)\b'
+decrease_indent_pattern = '^\s*(end|elsif|else|of|or)\b'
+word_characters = ["?", "!"]
+
+[overrides.string]
+completion_query_characters = ["-", "."]

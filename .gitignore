@@ -1,0 +1,10 @@
+/*.wasm
+/target
+/Cargo.lock
+
+# grammars/ is fully reproducible from tree-sitter-rugo/ via
+# scripts/setup-grammar.sh — never commit its contents.
+/grammars/
+
+# Node.js stuff
+/node_modules/
